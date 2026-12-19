@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate",
+  "description": "A modern, minimalist Student Task & Study Planner Android application for organizing assignments, exams, projects, and academic deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
